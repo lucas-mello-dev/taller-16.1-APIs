@@ -1,0 +1,39 @@
+#contenedorPersonajes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+body {
+    background-color: rgb(39, 43, 51);
+}
+
+#titulo {
+    color: white;
+}
+
+.personaje-card {
+    display: flex;
+    align-items: center;
+    background-color: #3c3e44;
+    padding: 1rem;
+    border-radius: 0.75rem;
+}
+
+.personaje-card img {
+    width: 20vw;
+    max-width: 150px;
+    height: auto;
+    border-radius: 0.5rem;
+}
+
+.personaje-info {
+    margin-left: 1.2em;
+    color: #ffffff;
+}
+
+.personaje-info h5 {
+    margin-bottom: 0.5em;
+    font-size: 1.5rem;
+}
